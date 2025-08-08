@@ -1,0 +1,31 @@
+{
+  "name": "task-manager-agile",
+  "version": "1.0.0",
+  "description": "Sistema de Gerenciamento de Tarefas - Projeto Ágil (Node.js + Express + Jest)",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/index.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand",
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "tasks",
+    "express",
+    "jest",
+    "kanban",
+    "agile"
+  ],
+  "author": "Rebeca",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
